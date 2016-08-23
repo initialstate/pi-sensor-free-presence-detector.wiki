@@ -2,7 +2,7 @@
 
 - [Introduction](Home)
 - [**Part 1**: Equipment](Part-1.-Equipment)
-- [**Part 2**: Setting up the CHIP](Part-2.-Setting-up-the-CHIP)
+- [**Part 2**: Setting up the Pi](Part-2.-Setting-up-the-Pi)
     - [Connecting to WiFi](Part-2.-Connecting-to-WiFi)
 - [**Part 3**: Presence Detection](Part-3.-Presence-Detection)
     - [Scanning for Devices](Part-3.-Scanning-for-Devices)
