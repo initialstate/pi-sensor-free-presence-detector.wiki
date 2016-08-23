@@ -1,0 +1,11 @@
+[PICTURE]
+
+If you're looking at this project, you probably already have everything you need to build it:
+* **Raspberry Pi** - I used a Zero, but any Pi should do (https://www.adafruit.com/products/2885)
+* **USB WiFi Adapter** (https://thepihut.com/products/usb-wifi-adapter-for-the-raspberry-pi)
+* **Micro USB to USB Adapter** (http://www.ebay.com/itm/like/172159445001)
+* **5V Micro USB power supply** (https://www.amazon.com/Raspberry-Pi-Micro-Supply-Charger/dp/B00DZLSEVI/)
+
+On to setting up our presence detector!
+
+[<< Introduction](Home) - [Part 2: Setting up the CHIP >>](Part-2.-Setting-up-the-CHIP)
