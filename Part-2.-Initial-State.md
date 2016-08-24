@@ -83,4 +83,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from your Pi!
 
-[<< Part 3: Scanning for Devices](Part-3.-Scanning-for-Devices) - [Part 3: The Code >>](Part-3.-The-Code)
+[<< Part 2: Scanning for Devices](Part-2.-Scanning-for-Devices) - [Part 2: The Code >>](Part-2.-The-Code)
