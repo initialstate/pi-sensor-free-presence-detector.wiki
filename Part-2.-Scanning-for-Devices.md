@@ -44,4 +44,4 @@ If your phone was found, the command will output its address. If it wasn't found
 
 The last thing we need to install is the Initial State python streamer so that we can stream who's home and who's not!
 
-[<< Part 3: Presence Detection](Part-3.-Presence-Detection) - [Part 3: Initial State >>](Part-3.-Initial-State)
+[<< Part 2: Presence Detection](Part-3.-Presence-Detection) - [Part 2: Initial State >>](Part-3.-Initial-State)
