@@ -9,4 +9,4 @@ If you're looking at this project, you probably already have everything you need
 
 On to setting up our presence detector!
 
-[<< Introduction](Home) - [Part 2: Setting up the Pi >>](Part-2.-Setting-up-the-Pi)
+[<< Introduction](Home) - [Part 2: Presence Detection >>](Part-2.-Presence-Detection)
