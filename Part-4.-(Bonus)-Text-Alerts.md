@@ -1,4 +1,4 @@
-<img width="250" alt="chiptriggers" align="left" src="https://cloud.githubusercontent.com/assets/10930201/17979759/d8b59eb4-6ac1-11e6-9ed6-7e4a76d4d52c.png">If you want a text or email alert every time someone's device leaves or arrives, you can easily set it up inside of Initial State!
+<img width="250" alt="pitriggers" align="left" src="https://cloud.githubusercontent.com/assets/10930201/17979791/06675dd4-6ac2-11e6-9fd5-4389d78acd6e.png">If you want a text or email alert every time someone's device leaves or arrives, you can easily set it up inside of Initial State!
 
 > Note: You will need to be on the [Pro plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
 
