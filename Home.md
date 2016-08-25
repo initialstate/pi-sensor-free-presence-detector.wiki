@@ -3,7 +3,7 @@
 
 #Introduction
 
-![pipresencemain](https://cloud.githubusercontent.com/assets/10930201/17980657/ef55bc86-6ac5-11e6-911b-11407c6cb0f1.png)
+![pipresencemain](https://cloud.githubusercontent.com/assets/10930201/17980701/27f5df6c-6ac6-11e6-8769-1cb1e04eb2b2.png)
 
 ```
 Project level: Beginner
