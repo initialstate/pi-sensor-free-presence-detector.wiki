@@ -16,7 +16,7 @@ Your trigger is now live and will fire when the condition is met!
 
 I set mine up to text me whenever someone was present:
 
-<p align="center"><img src="https://cloud.githubusercontent.com/assets/10930201/17818079/7ed16572-6607-11e6-8429-de184a34d75f.PNG" width="250"></p>
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/10930201/17979685/937cf66c-6ac1-11e6-80c6-31f0ac154cf4.JPG" width="250"></p>
 
 
 [<< Part 3: Reboot on Network Loss](Part-3.-Reboot-on-Network-Loss)
