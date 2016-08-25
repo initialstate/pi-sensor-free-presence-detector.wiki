@@ -14,7 +14,7 @@ Click the '+' button to add the Trigger condition and choose either email or SMS
 
 Your trigger is now live and will fire when the condition is met!
 
-I set mine up to text me whenever someone was present:
+I set mine up to text me when Adam, the hardest worker at Initial State, finally left the office:
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/10930201/17979685/937cf66c-6ac1-11e6-80c6-31f0ac154cf4.JPG" width="250"></p>
 
