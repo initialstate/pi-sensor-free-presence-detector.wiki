@@ -4,11 +4,11 @@
 
 We are going to follow the Trigger notification setup process outlined at [here](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
 
-Just click on the shelf icon (in the top tray to the left of the Initial State logo) if it's not already open, and click on "settings" beneath your "Who's Home?" bucket name. Click on the "Triggers" tab in the settings menu. 
+Just click on the shelf icon (in the top tray to the left of the Initial State logo) if it's not already open, and click on "settings" beneath your "Who's at the Office?" bucket name. Click on the "Triggers" tab in the settings menu. 
 
-You'll want to set up your triggers like mine on the left. Select the data stream to trigger on (you can use the drop-down list to select from existing streams once a data bucket has loaded or you can type in the stream name/key manually; *note Safari does not support HTML5 dropdown lists). In my example screenshot, I selected both "Rachel" and "Josh".
+You'll want to set up your triggers like mine on the left. Select the data stream to trigger on (you can use the drop-down list to select from existing streams once a data bucket has loaded or you can type in the stream name/key manually; *note Safari does not support HTML5 dropdown lists). In my example screenshot, I selected "Adam".
 
-Select the conditional operator, in this case '=', and set it equal to either present (which I symbolized with the emoji 🏡 , aka "house_with_garden") or whatever you used for not present.
+Select the conditional operator, in this case '=', and set it equal to either present (which I symbolized with the emoji 🏢  , aka "office") or whatever you used for not present (in my case 🚫 🏢 ).
 
 Click the '+' button to add the Trigger condition and choose either email or SMS. Click the '+' button to add the action. You'll need to input any verification code if adding a new phone number or email to complete setup. Click done to return to the main screen.
 
