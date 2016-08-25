@@ -1,4 +1,4 @@
-[PICTURE]
+![pipresence](https://cloud.githubusercontent.com/assets/10930201/17987320/ea48947e-6ae4-11e6-8b8e-7cd65a889432.jpeg)
 
 If you're looking at this project, you probably already have everything you need to build it:
 * **Raspberry Pi** - I used a Zero, but any Pi should do (https://www.adafruit.com/products/2885)
