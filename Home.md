@@ -7,6 +7,8 @@
 
 Looking for an easy and useful project for that Pi you just have lying around? Setup a sensor-free presence detector to let you know when someone's close enough to connect to the WiFi! Know who's home and who's not or when your favorite coworkers are at the office.
 
+This WiFi-based presence detector will take hardly any time at all, and you'll suddenly have a base for triggering all sorts of things when someone is detected.
+
 ```
 Project level: Beginner
 Approximate time to complete: An hour or less
