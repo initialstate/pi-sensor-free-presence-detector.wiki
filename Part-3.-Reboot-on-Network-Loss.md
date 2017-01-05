@@ -17,7 +17,7 @@ then
 fi
 ```
 
-The ping check for a connection. If it returns with a non-zero exit code, the script sends the shutdown command. Save and exit out of the script. Now make sure its permissions are in order:
+The ping checks for a connection. If it returns with a non-zero exit code, the script sends the shutdown command. Save and exit out of the script. Now make sure its permissions are in order:
 
 ```console
 sudo chmod 775 /usr/local/bin/checkwifi.sh
