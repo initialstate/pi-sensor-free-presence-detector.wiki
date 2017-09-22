@@ -1,6 +1,6 @@
 <img width="250" alt="pitriggers" align="left" src="https://cloud.githubusercontent.com/assets/10930201/17979791/06675dd4-6ac2-11e6-9fd5-4389d78acd6e.png">If you want a text or email alert every time someone's device leaves or arrives, you can easily set it up inside of Initial State!
 
-> Note: You will need to be on the [Personal plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
+> Note: You will need to be on the [Individual plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
 
 We are going to follow the Trigger notification setup process outlined at [here](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
 
