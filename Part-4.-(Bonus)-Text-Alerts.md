@@ -1,8 +1,8 @@
 <img width="250" alt="pitriggers" align="left" src="https://cloud.githubusercontent.com/assets/10930201/17979791/06675dd4-6ac2-11e6-9fd5-4389d78acd6e.png">If you want a text or email alert every time someone's device leaves or arrives, you can easily set it up inside of Initial State!
 
-> Note: You will need to be on the [Individual plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
+Go [here](https://support.initialstate.com/hc/en-us/articles/360003857212?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20Sign%20up%20for%20account) to sign up for an Initial State account. 
 
-We are going to follow the Trigger notification setup process outlined at [here](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
+We are going to follow the Trigger notification setup process outlined at [here](https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20Adding%20a%20Trigger%20Support%20Page).
 
 Just click on the shelf icon (in the top tray to the left of the Initial State logo) if it's not already open, and click on "settings" beneath your "Who's at the Office?" bucket name. Click on the "Triggers" tab in the settings menu. 
 
