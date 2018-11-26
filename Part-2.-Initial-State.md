@@ -3,7 +3,7 @@
 We want to stream a message every time someone enters or leaves the area to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device.
 
 ### Step 1: Register for Initial State Account
-Go [here](https://api.init.st/auth/#/register/?client=https:%2F%2Fiot.app.initialstate.com%2Fcb%2Fauth?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20Sign%20up%20for%20account) to create a new account.
+Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20Sign%20up%20for%20account) and create a new account.
 
 ### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Raspberry Pi:
